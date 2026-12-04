@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-03T23:44:51Z",
-  "date": "2026-12-03",
+  "updated": "2026-12-04T12:56:29Z",
+  "date": "2026-12-04",
   "fx": {
-    "USDJPY": 160.88,
-    "USDKRW": 1318,
-    "USDCNY": 6.6513,
-    "EURUSD": 1.0818,
-    "GBPUSD": 1.2969,
-    "DXY": 105.05,
+    "USDJPY": 161.033,
+    "USDKRW": 1319,
+    "USDCNY": 6.6578,
+    "EURUSD": 1.0807,
+    "GBPUSD": 1.2955,
+    "DXY": 105.22,
     "JPYKRW": 8.2
   },
   "equities": {
     "SPX": 7405,
-    "Nikkei": 60632,
-    "KOSPI": 5348,
-    "CSI300": 4059,
-    "EuroStoxx": 6210,
-    "FTSE": 10926
+    "Nikkei": 59944,
+    "KOSPI": 5241,
+    "CSI300": 4005,
+    "EuroStoxx": 6229,
+    "FTSE": 10994
   },
   "commodities": {
-    "brent": 90.15,
-    "wti": 84.35,
-    "gold": 3751.6,
-    "vix": 18.46
+    "brent": 90.61,
+    "wti": 82.32,
+    "gold": 3672.2,
+    "vix": 19.96
   },
   "us": {
     "policyRate": 4.0,
@@ -59,18 +59,18 @@
     "policyRate": 3.25,
     "policyRate_m1": 3.0,
     "policyRate_y1": 2.5,
-    "y2": 3.782,
-    "y2_d1": 3.754,
-    "y2_w1": 3.667,
+    "y2": 3.764,
+    "y2_d1": 3.782,
+    "y2_w1": 3.716,
     "y2_m1": 3.817,
     "y2_y1": 2.761,
-    "y10": 3.956,
-    "y10_d1": 3.93,
-    "y10_w1": 3.79,
+    "y10": 3.929,
+    "y10_d1": 3.956,
+    "y10_w1": 3.832,
     "y10_m1": 4.21,
     "y10_y1": 3.248,
     "slope": 17,
-    "slope_d1": 18,
+    "slope_d1": 17,
     "slope_w1": 12,
     "slope_m1": 39,
     "slope_y1": 49,
@@ -536,13 +536,13 @@
     }
   ],
   "fed": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "nextFOMC": "2026-12-08~09",
     "targetRange": "3.75\u20134.00%",
-    "marketOdds": "12\uc6d4 50bp \uc778\uc0c1 6% \u00b7 25bp \uc778\uc0c1 94% (\uc5f0\ubc29\uae30\uae08\uc120\ubb3c \ub0b4\uc7ac, 12/3 \uc885\uac00)",
-    "marketOddsEn": "Dec 50bp hike 6% \u00b7 25bp hike 94% (fed funds futures implied, 12/3 close)",
+    "marketOdds": "12\uc6d4 50bp \uc778\uc0c1 10% \u00b7 25bp \uc778\uc0c1 90% (\uc5f0\ubc29\uae30\uae08\uc120\ubb3c \ub0b4\uc7ac, 12/4 \uc885\uac00)",
+    "marketOddsEn": "Dec 50bp hike 10% \u00b7 25bp hike 90% (fed funds futures implied, 12/4 close)",
     "effr": 3.89,
-    "impliedAfter": 4.1542,
-    "impliedMoveBp": 26.4
+    "impliedAfter": 4.1648,
+    "impliedMoveBp": 27.5
   }
 }
